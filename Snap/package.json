@@ -1,0 +1,11 @@
+{
+  "name": "snap-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SNAP (Smart Navigation and Accessibility Platform) Chrome extension",
+  "scripts": {
+    "build": "powershell -ExecutionPolicy Bypass -File build.ps1",
+    "zip": "powershell -ExecutionPolicy Bypass -Command Compress-Archive -Path .\\dist\\* -DestinationPath .\\SNAP-extension.zip -Force",
+    "clean": "powershell -ExecutionPolicy Bypass -Command \"if (Test-Path dist) { Remove-Item -Recurse -Force dist }\""
+  }
+}
